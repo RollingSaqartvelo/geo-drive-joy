@@ -95,6 +95,15 @@ export const CARS: Car[] = [
     plate: "BE-800-00",
     description: "Ford Kuga (Escape) 2019 — надёжный и комфортный компактный SUV. Экономичный двигатель, просторный салон, отличная управляемость. Идеальный выбор для поездок по Батуми и всей Грузии.",
     specs: [{ label: "Engine", value: "1.5L EcoBoost" }, { label: "Transmission", value: "Automatic" }, { label: "Seats", value: "5" }, { label: "Class", value: "SUV" }] },
+  // Цены владельца в GEL: 1д 140, 2д 100, 3–5 95, 5–8 90, 8–10 85, 10+ 80.
+  // Расчёт: (GEL − 10) × 1.2 / 2.70 → USD, округление до кратного 5. ownerTiers = (GEL − 10) / 2.70.
+  { name: "Mazda 3 Black", slug: "mazda-3-black", year: 2015, seats: 5, price: 60, city: "batumi",
+    images: [{ url: "/mazda3-black-1.webp" }, { url: "/mazda3-black-2.webp" }, { url: "/mazda3-black-3.webp" }, { url: "/mazda3-black-4.webp" }, { url: "/mazda3-black-5.webp" }, { url: "/mazda3-black-6.webp" }, { url: "/mazda3-black-7.webp" }],
+    tiers: [{ label: "1 day", price: 60 }, { label: "2–4 days", price: 40 }, { label: "5–9 days", price: 35 }, { label: "10+ days", price: 30 }],
+    ownerTiers: [{ price: 48 }, { price: 33 }, { price: 30 }, { price: 26 }],
+    plate: "MM-207-LM",
+    description: "Mazda 3 седан в чёрном цвете — экономичный и стильный городской автомобиль. Двигатель SkyActiv, автоматическая коробка, мультимедиа с экраном, просторный багажник. Отличный выбор для поездок по Батуми и всей Грузии по доступной цене.",
+    specs: [{ label: "Engine", value: "2.0L SkyActiv" }, { label: "Transmission", value: "Automatic" }, { label: "Seats", value: "5" }, { label: "Color", value: "Black" }, { label: "Class", value: "Sedan" }] },
   { name: "BMW 430i Cabriolet M Sport", slug: "bmw-430i-cabriolet", year: 2019, seats: 4, price: 140, city: "batumi",
     images: [{ url: "/bmw430i-cab-1.webp" }, { url: "/bmw430i-cab-2.webp" }, { url: "/bmw430i-cab-3.webp" }],
     tiers: [{ label: "1–3 days", price: 140 }, { label: "4–7 days", price: 130 }, { label: "7–15 days", price: 120 }],
