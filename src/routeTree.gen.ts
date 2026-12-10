@@ -9,100 +9,35 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as VipTransfersRouteImport } from './routes/vip-transfers'
-import { Route as ToursRouteImport } from './routes/tours'
-import { Route as SemenRouteImport } from './routes/semen'
-import { Route as RentalConditionsRouteImport } from './routes/rental-conditions'
-import { Route as ProkatAvtomobileyBatumiRouteImport } from './routes/prokat-avtomobiley-batumi'
-import { Route as PashaRouteImport } from './routes/pasha'
-import { Route as LashaRouteImport } from './routes/lasha'
-import { Route as KakhaRouteImport } from './routes/kakha'
-import { Route as FaqRouteImport } from './routes/faq'
-import { Route as ContactRouteImport } from './routes/contact'
-import { Route as CarsRouteImport } from './routes/cars'
-import { Route as CarRentalBatumiRouteImport } from './routes/car-rental-batumi'
-import { Route as BatumiAirportCarRentalRouteImport } from './routes/batumi-airport-car-rental'
-import { Route as ArthurRouteImport } from './routes/arthur'
-import { Route as AdminRouteImport } from './routes/admin'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AdminRouteImport } from './routes/admin'
+import { Route as ArthurRouteImport } from './routes/arthur'
+import { Route as BatumiAirportCarRentalRouteImport } from './routes/batumi-airport-car-rental'
+import { Route as CarRentalBatumiRouteImport } from './routes/car-rental-batumi'
+import { Route as CarsRouteImport } from './routes/cars'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as FaqRouteImport } from './routes/faq'
+import { Route as KakhaRouteImport } from './routes/kakha'
+import { Route as LashaRouteImport } from './routes/lasha'
+import { Route as PashaRouteImport } from './routes/pasha'
+import { Route as ProkatAvtomobileyBatumiRouteImport } from './routes/prokat-avtomobiley-batumi'
+import { Route as RentalConditionsRouteImport } from './routes/rental-conditions'
+import { Route as SemenRouteImport } from './routes/semen'
+import { Route as ToursRouteImport } from './routes/tours'
+import { Route as VipTransfersRouteImport } from './routes/vip-transfers'
 import { Route as AdminIndexRouteImport } from './routes/admin.index'
-import { Route as CarSlugRouteImport } from './routes/car.$slug'
-import { Route as CalendarScopeRouteImport } from './routes/calendar.$scope'
-import { Route as AdminVehiclesRouteImport } from './routes/admin.vehicles'
-import { Route as AdminFinanceRouteImport } from './routes/admin.finance'
-import { Route as AdminClientsRouteImport } from './routes/admin.clients'
-import { Route as AdminCarsRouteImport } from './routes/admin.cars'
-import { Route as AdminCalendarRouteImport } from './routes/admin.calendar'
 import { Route as AdminAnalyticsRouteImport } from './routes/admin.analytics'
+import { Route as AdminCalendarRouteImport } from './routes/admin.calendar'
+import { Route as AdminCarsRouteImport } from './routes/admin.cars'
+import { Route as AdminClientsRouteImport } from './routes/admin.clients'
+import { Route as AdminFinanceRouteImport } from './routes/admin.finance'
+import { Route as AdminVehiclesRouteImport } from './routes/admin.vehicles'
+import { Route as CalendarScopeRouteImport } from './routes/calendar.$scope'
+import { Route as CarSlugRouteImport } from './routes/car.$slug'
 
-const VipTransfersRoute = VipTransfersRouteImport.update({
-  id: '/vip-transfers',
-  path: '/vip-transfers',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ToursRoute = ToursRouteImport.update({
-  id: '/tours',
-  path: '/tours',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SemenRoute = SemenRouteImport.update({
-  id: '/semen',
-  path: '/semen',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const RentalConditionsRoute = RentalConditionsRouteImport.update({
-  id: '/rental-conditions',
-  path: '/rental-conditions',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ProkatAvtomobileyBatumiRoute = ProkatAvtomobileyBatumiRouteImport.update({
-  id: '/prokat-avtomobiley-batumi',
-  path: '/prokat-avtomobiley-batumi',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const PashaRoute = PashaRouteImport.update({
-  id: '/pasha',
-  path: '/pasha',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const LashaRoute = LashaRouteImport.update({
-  id: '/lasha',
-  path: '/lasha',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const KakhaRoute = KakhaRouteImport.update({
-  id: '/kakha',
-  path: '/kakha',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const FaqRoute = FaqRouteImport.update({
-  id: '/faq',
-  path: '/faq',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ContactRoute = ContactRouteImport.update({
-  id: '/contact',
-  path: '/contact',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const CarsRoute = CarsRouteImport.update({
-  id: '/cars',
-  path: '/cars',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const CarRentalBatumiRoute = CarRentalBatumiRouteImport.update({
-  id: '/car-rental-batumi',
-  path: '/car-rental-batumi',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const BatumiAirportCarRentalRoute = BatumiAirportCarRentalRouteImport.update({
-  id: '/batumi-airport-car-rental',
-  path: '/batumi-airport-car-rental',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ArthurRoute = ArthurRouteImport.update({
-  id: '/arthur',
-  path: '/arthur',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AdminRoute = AdminRouteImport.update({
@@ -110,9 +45,74 @@ const AdminRoute = AdminRouteImport.update({
   path: '/admin',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const ArthurRoute = ArthurRouteImport.update({
+  id: '/arthur',
+  path: '/arthur',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BatumiAirportCarRentalRoute = BatumiAirportCarRentalRouteImport.update({
+  id: '/batumi-airport-car-rental',
+  path: '/batumi-airport-car-rental',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CarRentalBatumiRoute = CarRentalBatumiRouteImport.update({
+  id: '/car-rental-batumi',
+  path: '/car-rental-batumi',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CarsRoute = CarsRouteImport.update({
+  id: '/cars',
+  path: '/cars',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FaqRoute = FaqRouteImport.update({
+  id: '/faq',
+  path: '/faq',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const KakhaRoute = KakhaRouteImport.update({
+  id: '/kakha',
+  path: '/kakha',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LashaRoute = LashaRouteImport.update({
+  id: '/lasha',
+  path: '/lasha',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PashaRoute = PashaRouteImport.update({
+  id: '/pasha',
+  path: '/pasha',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProkatAvtomobileyBatumiRoute = ProkatAvtomobileyBatumiRouteImport.update({
+  id: '/prokat-avtomobiley-batumi',
+  path: '/prokat-avtomobiley-batumi',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RentalConditionsRoute = RentalConditionsRouteImport.update({
+  id: '/rental-conditions',
+  path: '/rental-conditions',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SemenRoute = SemenRouteImport.update({
+  id: '/semen',
+  path: '/semen',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ToursRoute = ToursRouteImport.update({
+  id: '/tours',
+  path: '/tours',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VipTransfersRoute = VipTransfersRouteImport.update({
+  id: '/vip-transfers',
+  path: '/vip-transfers',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AdminIndexRoute = AdminIndexRouteImport.update({
@@ -120,34 +120,9 @@ const AdminIndexRoute = AdminIndexRouteImport.update({
   path: '/',
   getParentRoute: () => AdminRoute,
 } as any)
-const CarSlugRoute = CarSlugRouteImport.update({
-  id: '/car/$slug',
-  path: '/car/$slug',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const CalendarScopeRoute = CalendarScopeRouteImport.update({
-  id: '/calendar/$scope',
-  path: '/calendar/$scope',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AdminVehiclesRoute = AdminVehiclesRouteImport.update({
-  id: '/vehicles',
-  path: '/vehicles',
-  getParentRoute: () => AdminRoute,
-} as any)
-const AdminFinanceRoute = AdminFinanceRouteImport.update({
-  id: '/finance',
-  path: '/finance',
-  getParentRoute: () => AdminRoute,
-} as any)
-const AdminClientsRoute = AdminClientsRouteImport.update({
-  id: '/clients',
-  path: '/clients',
-  getParentRoute: () => AdminRoute,
-} as any)
-const AdminCarsRoute = AdminCarsRouteImport.update({
-  id: '/cars',
-  path: '/cars',
+const AdminAnalyticsRoute = AdminAnalyticsRouteImport.update({
+  id: '/analytics',
+  path: '/analytics',
   getParentRoute: () => AdminRoute,
 } as any)
 const AdminCalendarRoute = AdminCalendarRouteImport.update({
@@ -155,10 +130,35 @@ const AdminCalendarRoute = AdminCalendarRouteImport.update({
   path: '/calendar',
   getParentRoute: () => AdminRoute,
 } as any)
-const AdminAnalyticsRoute = AdminAnalyticsRouteImport.update({
-  id: '/analytics',
-  path: '/analytics',
+const AdminCarsRoute = AdminCarsRouteImport.update({
+  id: '/cars',
+  path: '/cars',
   getParentRoute: () => AdminRoute,
+} as any)
+const AdminClientsRoute = AdminClientsRouteImport.update({
+  id: '/clients',
+  path: '/clients',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminFinanceRoute = AdminFinanceRouteImport.update({
+  id: '/finance',
+  path: '/finance',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminVehiclesRoute = AdminVehiclesRouteImport.update({
+  id: '/vehicles',
+  path: '/vehicles',
+  getParentRoute: () => AdminRoute,
+} as any)
+const CalendarScopeRoute = CalendarScopeRouteImport.update({
+  id: '/calendar/$scope',
+  path: '/calendar/$scope',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CarSlugRoute = CarSlugRouteImport.update({
+  id: '/car/$slug',
+  path: '/car/$slug',
+  getParentRoute: () => rootRouteImport,
 } as any)
 
 export interface FileRoutesByFullPath {
@@ -348,102 +348,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/vip-transfers': {
-      id: '/vip-transfers'
-      path: '/vip-transfers'
-      fullPath: '/vip-transfers'
-      preLoaderRoute: typeof VipTransfersRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/tours': {
-      id: '/tours'
-      path: '/tours'
-      fullPath: '/tours'
-      preLoaderRoute: typeof ToursRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/semen': {
-      id: '/semen'
-      path: '/semen'
-      fullPath: '/semen'
-      preLoaderRoute: typeof SemenRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/rental-conditions': {
-      id: '/rental-conditions'
-      path: '/rental-conditions'
-      fullPath: '/rental-conditions'
-      preLoaderRoute: typeof RentalConditionsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/prokat-avtomobiley-batumi': {
-      id: '/prokat-avtomobiley-batumi'
-      path: '/prokat-avtomobiley-batumi'
-      fullPath: '/prokat-avtomobiley-batumi'
-      preLoaderRoute: typeof ProkatAvtomobileyBatumiRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/pasha': {
-      id: '/pasha'
-      path: '/pasha'
-      fullPath: '/pasha'
-      preLoaderRoute: typeof PashaRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/lasha': {
-      id: '/lasha'
-      path: '/lasha'
-      fullPath: '/lasha'
-      preLoaderRoute: typeof LashaRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/kakha': {
-      id: '/kakha'
-      path: '/kakha'
-      fullPath: '/kakha'
-      preLoaderRoute: typeof KakhaRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/faq': {
-      id: '/faq'
-      path: '/faq'
-      fullPath: '/faq'
-      preLoaderRoute: typeof FaqRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/contact': {
-      id: '/contact'
-      path: '/contact'
-      fullPath: '/contact'
-      preLoaderRoute: typeof ContactRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/cars': {
-      id: '/cars'
-      path: '/cars'
-      fullPath: '/cars'
-      preLoaderRoute: typeof CarsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/car-rental-batumi': {
-      id: '/car-rental-batumi'
-      path: '/car-rental-batumi'
-      fullPath: '/car-rental-batumi'
-      preLoaderRoute: typeof CarRentalBatumiRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/batumi-airport-car-rental': {
-      id: '/batumi-airport-car-rental'
-      path: '/batumi-airport-car-rental'
-      fullPath: '/batumi-airport-car-rental'
-      preLoaderRoute: typeof BatumiAirportCarRentalRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/arthur': {
-      id: '/arthur'
-      path: '/arthur'
-      fullPath: '/arthur'
-      preLoaderRoute: typeof ArthurRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/admin': {
@@ -453,11 +362,102 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdminRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/arthur': {
+      id: '/arthur'
+      path: '/arthur'
+      fullPath: '/arthur'
+      preLoaderRoute: typeof ArthurRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/batumi-airport-car-rental': {
+      id: '/batumi-airport-car-rental'
+      path: '/batumi-airport-car-rental'
+      fullPath: '/batumi-airport-car-rental'
+      preLoaderRoute: typeof BatumiAirportCarRentalRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/car-rental-batumi': {
+      id: '/car-rental-batumi'
+      path: '/car-rental-batumi'
+      fullPath: '/car-rental-batumi'
+      preLoaderRoute: typeof CarRentalBatumiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cars': {
+      id: '/cars'
+      path: '/cars'
+      fullPath: '/cars'
+      preLoaderRoute: typeof CarsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/faq': {
+      id: '/faq'
+      path: '/faq'
+      fullPath: '/faq'
+      preLoaderRoute: typeof FaqRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kakha': {
+      id: '/kakha'
+      path: '/kakha'
+      fullPath: '/kakha'
+      preLoaderRoute: typeof KakhaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/lasha': {
+      id: '/lasha'
+      path: '/lasha'
+      fullPath: '/lasha'
+      preLoaderRoute: typeof LashaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/pasha': {
+      id: '/pasha'
+      path: '/pasha'
+      fullPath: '/pasha'
+      preLoaderRoute: typeof PashaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/prokat-avtomobiley-batumi': {
+      id: '/prokat-avtomobiley-batumi'
+      path: '/prokat-avtomobiley-batumi'
+      fullPath: '/prokat-avtomobiley-batumi'
+      preLoaderRoute: typeof ProkatAvtomobileyBatumiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/rental-conditions': {
+      id: '/rental-conditions'
+      path: '/rental-conditions'
+      fullPath: '/rental-conditions'
+      preLoaderRoute: typeof RentalConditionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/semen': {
+      id: '/semen'
+      path: '/semen'
+      fullPath: '/semen'
+      preLoaderRoute: typeof SemenRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tours': {
+      id: '/tours'
+      path: '/tours'
+      fullPath: '/tours'
+      preLoaderRoute: typeof ToursRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/vip-transfers': {
+      id: '/vip-transfers'
+      path: '/vip-transfers'
+      fullPath: '/vip-transfers'
+      preLoaderRoute: typeof VipTransfersRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/admin/': {
@@ -467,46 +467,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdminIndexRouteImport
       parentRoute: typeof AdminRoute
     }
-    '/car/$slug': {
-      id: '/car/$slug'
-      path: '/car/$slug'
-      fullPath: '/car/$slug'
-      preLoaderRoute: typeof CarSlugRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/calendar/$scope': {
-      id: '/calendar/$scope'
-      path: '/calendar/$scope'
-      fullPath: '/calendar/$scope'
-      preLoaderRoute: typeof CalendarScopeRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/admin/vehicles': {
-      id: '/admin/vehicles'
-      path: '/vehicles'
-      fullPath: '/admin/vehicles'
-      preLoaderRoute: typeof AdminVehiclesRouteImport
-      parentRoute: typeof AdminRoute
-    }
-    '/admin/finance': {
-      id: '/admin/finance'
-      path: '/finance'
-      fullPath: '/admin/finance'
-      preLoaderRoute: typeof AdminFinanceRouteImport
-      parentRoute: typeof AdminRoute
-    }
-    '/admin/clients': {
-      id: '/admin/clients'
-      path: '/clients'
-      fullPath: '/admin/clients'
-      preLoaderRoute: typeof AdminClientsRouteImport
-      parentRoute: typeof AdminRoute
-    }
-    '/admin/cars': {
-      id: '/admin/cars'
-      path: '/cars'
-      fullPath: '/admin/cars'
-      preLoaderRoute: typeof AdminCarsRouteImport
+    '/admin/analytics': {
+      id: '/admin/analytics'
+      path: '/analytics'
+      fullPath: '/admin/analytics'
+      preLoaderRoute: typeof AdminAnalyticsRouteImport
       parentRoute: typeof AdminRoute
     }
     '/admin/calendar': {
@@ -516,12 +481,47 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdminCalendarRouteImport
       parentRoute: typeof AdminRoute
     }
-    '/admin/analytics': {
-      id: '/admin/analytics'
-      path: '/analytics'
-      fullPath: '/admin/analytics'
-      preLoaderRoute: typeof AdminAnalyticsRouteImport
+    '/admin/cars': {
+      id: '/admin/cars'
+      path: '/cars'
+      fullPath: '/admin/cars'
+      preLoaderRoute: typeof AdminCarsRouteImport
       parentRoute: typeof AdminRoute
+    }
+    '/admin/clients': {
+      id: '/admin/clients'
+      path: '/clients'
+      fullPath: '/admin/clients'
+      preLoaderRoute: typeof AdminClientsRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/finance': {
+      id: '/admin/finance'
+      path: '/finance'
+      fullPath: '/admin/finance'
+      preLoaderRoute: typeof AdminFinanceRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/vehicles': {
+      id: '/admin/vehicles'
+      path: '/vehicles'
+      fullPath: '/admin/vehicles'
+      preLoaderRoute: typeof AdminVehiclesRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/calendar/$scope': {
+      id: '/calendar/$scope'
+      path: '/calendar/$scope'
+      fullPath: '/calendar/$scope'
+      preLoaderRoute: typeof CalendarScopeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/car/$slug': {
+      id: '/car/$slug'
+      path: '/car/$slug'
+      fullPath: '/car/$slug'
+      preLoaderRoute: typeof CarSlugRouteImport
+      parentRoute: typeof rootRouteImport
     }
   }
 }
