@@ -9,21 +9,37 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as VipTransfersRouteImport } from './routes/vip-transfers'
 import { Route as ToursRouteImport } from './routes/tours'
 import { Route as SemenRouteImport } from './routes/semen'
+import { Route as RentalConditionsRouteImport } from './routes/rental-conditions'
+import { Route as ProkatAvtomobileyBatumiRouteImport } from './routes/prokat-avtomobiley-batumi'
+import { Route as PashaRouteImport } from './routes/pasha'
+import { Route as LashaRouteImport } from './routes/lasha'
 import { Route as KakhaRouteImport } from './routes/kakha'
+import { Route as FaqRouteImport } from './routes/faq'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as CarsRouteImport } from './routes/cars'
+import { Route as CarRentalBatumiRouteImport } from './routes/car-rental-batumi'
+import { Route as BatumiAirportCarRentalRouteImport } from './routes/batumi-airport-car-rental'
 import { Route as ArthurRouteImport } from './routes/arthur'
 import { Route as AdminRouteImport } from './routes/admin'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AdminIndexRouteImport } from './routes/admin.index'
 import { Route as CarSlugRouteImport } from './routes/car.$slug'
 import { Route as CalendarScopeRouteImport } from './routes/calendar.$scope'
+import { Route as AdminVehiclesRouteImport } from './routes/admin.vehicles'
 import { Route as AdminFinanceRouteImport } from './routes/admin.finance'
+import { Route as AdminClientsRouteImport } from './routes/admin.clients'
 import { Route as AdminCarsRouteImport } from './routes/admin.cars'
 import { Route as AdminCalendarRouteImport } from './routes/admin.calendar'
+import { Route as AdminAnalyticsRouteImport } from './routes/admin.analytics'
 
+const VipTransfersRoute = VipTransfersRouteImport.update({
+  id: '/vip-transfers',
+  path: '/vip-transfers',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ToursRoute = ToursRouteImport.update({
   id: '/tours',
   path: '/tours',
@@ -34,9 +50,34 @@ const SemenRoute = SemenRouteImport.update({
   path: '/semen',
   getParentRoute: () => rootRouteImport,
 } as any)
+const RentalConditionsRoute = RentalConditionsRouteImport.update({
+  id: '/rental-conditions',
+  path: '/rental-conditions',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProkatAvtomobileyBatumiRoute = ProkatAvtomobileyBatumiRouteImport.update({
+  id: '/prokat-avtomobiley-batumi',
+  path: '/prokat-avtomobiley-batumi',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PashaRoute = PashaRouteImport.update({
+  id: '/pasha',
+  path: '/pasha',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LashaRoute = LashaRouteImport.update({
+  id: '/lasha',
+  path: '/lasha',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const KakhaRoute = KakhaRouteImport.update({
   id: '/kakha',
   path: '/kakha',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FaqRoute = FaqRouteImport.update({
+  id: '/faq',
+  path: '/faq',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ContactRoute = ContactRouteImport.update({
@@ -47,6 +88,16 @@ const ContactRoute = ContactRouteImport.update({
 const CarsRoute = CarsRouteImport.update({
   id: '/cars',
   path: '/cars',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CarRentalBatumiRoute = CarRentalBatumiRouteImport.update({
+  id: '/car-rental-batumi',
+  path: '/car-rental-batumi',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BatumiAirportCarRentalRoute = BatumiAirportCarRentalRouteImport.update({
+  id: '/batumi-airport-car-rental',
+  path: '/batumi-airport-car-rental',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ArthurRoute = ArthurRouteImport.update({
@@ -79,9 +130,19 @@ const CalendarScopeRoute = CalendarScopeRouteImport.update({
   path: '/calendar/$scope',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AdminVehiclesRoute = AdminVehiclesRouteImport.update({
+  id: '/vehicles',
+  path: '/vehicles',
+  getParentRoute: () => AdminRoute,
+} as any)
 const AdminFinanceRoute = AdminFinanceRouteImport.update({
   id: '/finance',
   path: '/finance',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminClientsRoute = AdminClientsRouteImport.update({
+  id: '/clients',
+  path: '/clients',
   getParentRoute: () => AdminRoute,
 } as any)
 const AdminCarsRoute = AdminCarsRouteImport.update({
@@ -94,19 +155,35 @@ const AdminCalendarRoute = AdminCalendarRouteImport.update({
   path: '/calendar',
   getParentRoute: () => AdminRoute,
 } as any)
+const AdminAnalyticsRoute = AdminAnalyticsRouteImport.update({
+  id: '/analytics',
+  path: '/analytics',
+  getParentRoute: () => AdminRoute,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/admin': typeof AdminRouteWithChildren
   '/arthur': typeof ArthurRoute
+  '/batumi-airport-car-rental': typeof BatumiAirportCarRentalRoute
+  '/car-rental-batumi': typeof CarRentalBatumiRoute
   '/cars': typeof CarsRoute
   '/contact': typeof ContactRoute
+  '/faq': typeof FaqRoute
   '/kakha': typeof KakhaRoute
+  '/lasha': typeof LashaRoute
+  '/pasha': typeof PashaRoute
+  '/prokat-avtomobiley-batumi': typeof ProkatAvtomobileyBatumiRoute
+  '/rental-conditions': typeof RentalConditionsRoute
   '/semen': typeof SemenRoute
   '/tours': typeof ToursRoute
+  '/vip-transfers': typeof VipTransfersRoute
+  '/admin/analytics': typeof AdminAnalyticsRoute
   '/admin/calendar': typeof AdminCalendarRoute
   '/admin/cars': typeof AdminCarsRoute
+  '/admin/clients': typeof AdminClientsRoute
   '/admin/finance': typeof AdminFinanceRoute
+  '/admin/vehicles': typeof AdminVehiclesRoute
   '/calendar/$scope': typeof CalendarScopeRoute
   '/car/$slug': typeof CarSlugRoute
   '/admin/': typeof AdminIndexRoute
@@ -114,14 +191,25 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/arthur': typeof ArthurRoute
+  '/batumi-airport-car-rental': typeof BatumiAirportCarRentalRoute
+  '/car-rental-batumi': typeof CarRentalBatumiRoute
   '/cars': typeof CarsRoute
   '/contact': typeof ContactRoute
+  '/faq': typeof FaqRoute
   '/kakha': typeof KakhaRoute
+  '/lasha': typeof LashaRoute
+  '/pasha': typeof PashaRoute
+  '/prokat-avtomobiley-batumi': typeof ProkatAvtomobileyBatumiRoute
+  '/rental-conditions': typeof RentalConditionsRoute
   '/semen': typeof SemenRoute
   '/tours': typeof ToursRoute
+  '/vip-transfers': typeof VipTransfersRoute
+  '/admin/analytics': typeof AdminAnalyticsRoute
   '/admin/calendar': typeof AdminCalendarRoute
   '/admin/cars': typeof AdminCarsRoute
+  '/admin/clients': typeof AdminClientsRoute
   '/admin/finance': typeof AdminFinanceRoute
+  '/admin/vehicles': typeof AdminVehiclesRoute
   '/calendar/$scope': typeof CalendarScopeRoute
   '/car/$slug': typeof CarSlugRoute
   '/admin': typeof AdminIndexRoute
@@ -131,14 +219,25 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/admin': typeof AdminRouteWithChildren
   '/arthur': typeof ArthurRoute
+  '/batumi-airport-car-rental': typeof BatumiAirportCarRentalRoute
+  '/car-rental-batumi': typeof CarRentalBatumiRoute
   '/cars': typeof CarsRoute
   '/contact': typeof ContactRoute
+  '/faq': typeof FaqRoute
   '/kakha': typeof KakhaRoute
+  '/lasha': typeof LashaRoute
+  '/pasha': typeof PashaRoute
+  '/prokat-avtomobiley-batumi': typeof ProkatAvtomobileyBatumiRoute
+  '/rental-conditions': typeof RentalConditionsRoute
   '/semen': typeof SemenRoute
   '/tours': typeof ToursRoute
+  '/vip-transfers': typeof VipTransfersRoute
+  '/admin/analytics': typeof AdminAnalyticsRoute
   '/admin/calendar': typeof AdminCalendarRoute
   '/admin/cars': typeof AdminCarsRoute
+  '/admin/clients': typeof AdminClientsRoute
   '/admin/finance': typeof AdminFinanceRoute
+  '/admin/vehicles': typeof AdminVehiclesRoute
   '/calendar/$scope': typeof CalendarScopeRoute
   '/car/$slug': typeof CarSlugRoute
   '/admin/': typeof AdminIndexRoute
@@ -149,14 +248,25 @@ export interface FileRouteTypes {
     | '/'
     | '/admin'
     | '/arthur'
+    | '/batumi-airport-car-rental'
+    | '/car-rental-batumi'
     | '/cars'
     | '/contact'
+    | '/faq'
     | '/kakha'
+    | '/lasha'
+    | '/pasha'
+    | '/prokat-avtomobiley-batumi'
+    | '/rental-conditions'
     | '/semen'
     | '/tours'
+    | '/vip-transfers'
+    | '/admin/analytics'
     | '/admin/calendar'
     | '/admin/cars'
+    | '/admin/clients'
     | '/admin/finance'
+    | '/admin/vehicles'
     | '/calendar/$scope'
     | '/car/$slug'
     | '/admin/'
@@ -164,14 +274,25 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/arthur'
+    | '/batumi-airport-car-rental'
+    | '/car-rental-batumi'
     | '/cars'
     | '/contact'
+    | '/faq'
     | '/kakha'
+    | '/lasha'
+    | '/pasha'
+    | '/prokat-avtomobiley-batumi'
+    | '/rental-conditions'
     | '/semen'
     | '/tours'
+    | '/vip-transfers'
+    | '/admin/analytics'
     | '/admin/calendar'
     | '/admin/cars'
+    | '/admin/clients'
     | '/admin/finance'
+    | '/admin/vehicles'
     | '/calendar/$scope'
     | '/car/$slug'
     | '/admin'
@@ -180,14 +301,25 @@ export interface FileRouteTypes {
     | '/'
     | '/admin'
     | '/arthur'
+    | '/batumi-airport-car-rental'
+    | '/car-rental-batumi'
     | '/cars'
     | '/contact'
+    | '/faq'
     | '/kakha'
+    | '/lasha'
+    | '/pasha'
+    | '/prokat-avtomobiley-batumi'
+    | '/rental-conditions'
     | '/semen'
     | '/tours'
+    | '/vip-transfers'
+    | '/admin/analytics'
     | '/admin/calendar'
     | '/admin/cars'
+    | '/admin/clients'
     | '/admin/finance'
+    | '/admin/vehicles'
     | '/calendar/$scope'
     | '/car/$slug'
     | '/admin/'
@@ -197,17 +329,32 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AdminRoute: typeof AdminRouteWithChildren
   ArthurRoute: typeof ArthurRoute
+  BatumiAirportCarRentalRoute: typeof BatumiAirportCarRentalRoute
+  CarRentalBatumiRoute: typeof CarRentalBatumiRoute
   CarsRoute: typeof CarsRoute
   ContactRoute: typeof ContactRoute
+  FaqRoute: typeof FaqRoute
   KakhaRoute: typeof KakhaRoute
+  LashaRoute: typeof LashaRoute
+  PashaRoute: typeof PashaRoute
+  ProkatAvtomobileyBatumiRoute: typeof ProkatAvtomobileyBatumiRoute
+  RentalConditionsRoute: typeof RentalConditionsRoute
   SemenRoute: typeof SemenRoute
   ToursRoute: typeof ToursRoute
+  VipTransfersRoute: typeof VipTransfersRoute
   CalendarScopeRoute: typeof CalendarScopeRoute
   CarSlugRoute: typeof CarSlugRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/vip-transfers': {
+      id: '/vip-transfers'
+      path: '/vip-transfers'
+      fullPath: '/vip-transfers'
+      preLoaderRoute: typeof VipTransfersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/tours': {
       id: '/tours'
       path: '/tours'
@@ -222,11 +369,46 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SemenRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/rental-conditions': {
+      id: '/rental-conditions'
+      path: '/rental-conditions'
+      fullPath: '/rental-conditions'
+      preLoaderRoute: typeof RentalConditionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/prokat-avtomobiley-batumi': {
+      id: '/prokat-avtomobiley-batumi'
+      path: '/prokat-avtomobiley-batumi'
+      fullPath: '/prokat-avtomobiley-batumi'
+      preLoaderRoute: typeof ProkatAvtomobileyBatumiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/pasha': {
+      id: '/pasha'
+      path: '/pasha'
+      fullPath: '/pasha'
+      preLoaderRoute: typeof PashaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/lasha': {
+      id: '/lasha'
+      path: '/lasha'
+      fullPath: '/lasha'
+      preLoaderRoute: typeof LashaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/kakha': {
       id: '/kakha'
       path: '/kakha'
       fullPath: '/kakha'
       preLoaderRoute: typeof KakhaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/faq': {
+      id: '/faq'
+      path: '/faq'
+      fullPath: '/faq'
+      preLoaderRoute: typeof FaqRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/contact': {
@@ -241,6 +423,20 @@ declare module '@tanstack/react-router' {
       path: '/cars'
       fullPath: '/cars'
       preLoaderRoute: typeof CarsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/car-rental-batumi': {
+      id: '/car-rental-batumi'
+      path: '/car-rental-batumi'
+      fullPath: '/car-rental-batumi'
+      preLoaderRoute: typeof CarRentalBatumiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/batumi-airport-car-rental': {
+      id: '/batumi-airport-car-rental'
+      path: '/batumi-airport-car-rental'
+      fullPath: '/batumi-airport-car-rental'
+      preLoaderRoute: typeof BatumiAirportCarRentalRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/arthur': {
@@ -285,11 +481,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CalendarScopeRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/admin/vehicles': {
+      id: '/admin/vehicles'
+      path: '/vehicles'
+      fullPath: '/admin/vehicles'
+      preLoaderRoute: typeof AdminVehiclesRouteImport
+      parentRoute: typeof AdminRoute
+    }
     '/admin/finance': {
       id: '/admin/finance'
       path: '/finance'
       fullPath: '/admin/finance'
       preLoaderRoute: typeof AdminFinanceRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/clients': {
+      id: '/admin/clients'
+      path: '/clients'
+      fullPath: '/admin/clients'
+      preLoaderRoute: typeof AdminClientsRouteImport
       parentRoute: typeof AdminRoute
     }
     '/admin/cars': {
@@ -306,20 +516,33 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdminCalendarRouteImport
       parentRoute: typeof AdminRoute
     }
+    '/admin/analytics': {
+      id: '/admin/analytics'
+      path: '/analytics'
+      fullPath: '/admin/analytics'
+      preLoaderRoute: typeof AdminAnalyticsRouteImport
+      parentRoute: typeof AdminRoute
+    }
   }
 }
 
 interface AdminRouteChildren {
+  AdminAnalyticsRoute: typeof AdminAnalyticsRoute
   AdminCalendarRoute: typeof AdminCalendarRoute
   AdminCarsRoute: typeof AdminCarsRoute
+  AdminClientsRoute: typeof AdminClientsRoute
   AdminFinanceRoute: typeof AdminFinanceRoute
+  AdminVehiclesRoute: typeof AdminVehiclesRoute
   AdminIndexRoute: typeof AdminIndexRoute
 }
 
 const AdminRouteChildren: AdminRouteChildren = {
+  AdminAnalyticsRoute: AdminAnalyticsRoute,
   AdminCalendarRoute: AdminCalendarRoute,
   AdminCarsRoute: AdminCarsRoute,
+  AdminClientsRoute: AdminClientsRoute,
   AdminFinanceRoute: AdminFinanceRoute,
+  AdminVehiclesRoute: AdminVehiclesRoute,
   AdminIndexRoute: AdminIndexRoute,
 }
 
@@ -329,11 +552,19 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AdminRoute: AdminRouteWithChildren,
   ArthurRoute: ArthurRoute,
+  BatumiAirportCarRentalRoute: BatumiAirportCarRentalRoute,
+  CarRentalBatumiRoute: CarRentalBatumiRoute,
   CarsRoute: CarsRoute,
   ContactRoute: ContactRoute,
+  FaqRoute: FaqRoute,
   KakhaRoute: KakhaRoute,
+  LashaRoute: LashaRoute,
+  PashaRoute: PashaRoute,
+  ProkatAvtomobileyBatumiRoute: ProkatAvtomobileyBatumiRoute,
+  RentalConditionsRoute: RentalConditionsRoute,
   SemenRoute: SemenRoute,
   ToursRoute: ToursRoute,
+  VipTransfersRoute: VipTransfersRoute,
   CalendarScopeRoute: CalendarScopeRoute,
   CarSlugRoute: CarSlugRoute,
 }
