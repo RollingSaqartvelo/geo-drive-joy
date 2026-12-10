@@ -136,7 +136,7 @@ export async function syncBookings(): Promise<AdminBooking[]> {
     await migrateOnce();
     const { data, error } = await sb.from("bookings").select("*").order("start_date", { ascending: true });
     if (error) throw error;
-    const remote = (data || []).map(bookingFromRow);
+    const remote: AdminBooking[] = (data || []).map(bookingFromRow);
     // Восстановление: локальные брони, которых нет в базе (сорвавшиеся push'и),
     // до-заливаем в базу и включаем в результат — чтобы они не пропали.
     const remoteIds = new Set(remote.map(r => r.id));
